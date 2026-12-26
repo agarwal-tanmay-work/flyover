@@ -1,0 +1,35 @@
+{
+ "photo": "Sentinel-2B, 20 October 2025, 05:30 UTC, tile T43QCA",
+ "trucks": [
+  {
+   "x": 672,
+   "y": 461,
+   "speed": 75,
+   "up": true
+  },
+  {
+   "x": 835,
+   "y": 432,
+   "speed": 70,
+   "up": true
+  },
+  {
+   "x": 1041,
+   "y": 393,
+   "speed": 78,
+   "up": true
+  },
+  {
+   "x": 1245,
+   "y": 375,
+   "speed": 51,
+   "up": true
+  },
+  {
+   "x": 814,
+   "y": 436,
+   "speed": 53,
+   "up": false
+  }
+ ]
+}

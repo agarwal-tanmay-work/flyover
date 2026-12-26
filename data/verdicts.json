@@ -1,0 +1,166 @@
+{
+ "mumbai-pune": {
+  "answer": "no change",
+  "change": 3.055603829204883,
+  "low": 0.5892552040963979,
+  "high": 5.301893276198949,
+  "before": 64.9403923286532,
+  "after": 68.20060357029149,
+  "ways": [
+   {
+    "way": "loose, 7 photos as background",
+    "answer": "no change",
+    "change": 2.4522541225882906,
+    "low": 0.23998033699089139,
+    "high": 4.70868252474468
+   },
+   {
+    "way": "loose, 15 photos as background",
+    "answer": "faster",
+    "change": 3.2660766369068273,
+    "low": 1.087488413193231,
+    "high": 6.391525965319777
+   },
+   {
+    "way": "standard, 7 photos as background",
+    "answer": "no change",
+    "change": 2.8509964167714816,
+    "low": 0.41986975599034093,
+    "high": 4.968935744285658
+   },
+   {
+    "way": "standard, 15 photos as background",
+    "answer": "faster",
+    "change": 3.260211241638284,
+    "low": 1.07631039446899,
+    "high": 6.2929298176406006
+   },
+   {
+    "way": "strict, 7 photos as background",
+    "answer": "faster",
+    "change": 3.4014253162941053,
+    "low": 0.7586406522024547,
+    "high": 5.6348508081122395
+   },
+   {
+    "way": "strict, 15 photos as background",
+    "answer": "no change",
+    "change": 1.645937715319987,
+    "low": -0.4623393076546699,
+    "high": 4.6208055733151605
+   }
+  ],
+  "places": [
+   {
+    "name": "Mumbai–Pune Expressway",
+    "before": 67.07293325792553,
+    "after": 67.28010058758133,
+    "vehicles_before": 950,
+    "vehicles_after": 1070,
+    "days_before": 57,
+    "days_after": 63
+   },
+   {
+    "name": "Mumbai–Pune Expressway, Khalapur side",
+    "before": 61.492448920221946,
+    "after": 64.02170369633022,
+    "vehicles_before": 362,
+    "vehicles_after": 659,
+    "days_before": 33,
+    "days_after": 37
+   },
+   {
+    "name": "Mumbai–Pune Expressway, Talegaon side",
+    "before": 64.6512148573199,
+    "after": 67.6456895847069,
+    "vehicles_before": 719,
+    "vehicles_after": 832,
+    "days_before": 57,
+    "days_after": 63
+   }
+  ],
+  "km": 51.9
+ },
+ "bengaluru-mysuru": {
+  "answer": "no change",
+  "change": 1.0722748636523685,
+  "low": -2.057949572337108,
+  "high": 4.374034928427962,
+  "before": 71.741829527445,
+  "after": 73.04436192589743,
+  "ways": [
+   {
+    "way": "loose, 7 photos as background",
+    "answer": "no change",
+    "change": 0.842017328852306,
+    "low": -2.1415838180163562,
+    "high": 3.5277852412641653
+   },
+   {
+    "way": "loose, 15 photos as background",
+    "answer": "no change",
+    "change": 0.19656505540669092,
+    "low": -3.3055281491210264,
+    "high": 3.273383507683693
+   },
+   {
+    "way": "standard, 7 photos as background",
+    "answer": "no change",
+    "change": 1.3867570659900283,
+    "low": -1.3794046727245708,
+    "high": 3.953485937771909
+   },
+   {
+    "way": "standard, 15 photos as background",
+    "answer": "no change",
+    "change": 1.302532398452431,
+    "low": -1.97431532665786,
+    "high": 4.817920691849955
+   },
+   {
+    "way": "strict, 7 photos as background",
+    "answer": "cannot tell yet",
+    "change": 2.0369035419450463,
+    "low": -1.753946215698229,
+    "high": 6.403232381128582
+   },
+   {
+    "way": "strict, 15 photos as background",
+    "answer": "no change",
+    "change": 0.7657968531151701,
+    "low": -2.7985884980813935,
+    "high": 4.7945839190840145
+   }
+  ],
+  "places": [
+   {
+    "name": "Bengaluru–Mysuru Expressway",
+    "before": 74.84726170470857,
+    "after": 74.72245200071131,
+    "vehicles_before": 306,
+    "vehicles_after": 545,
+    "days_before": 30,
+    "days_after": 35
+   },
+   {
+    "name": "Bengaluru–Mysuru Expressway, Mandya side",
+    "before": 74.30999662929077,
+    "after": 72.88326135506819,
+    "vehicles_before": 156,
+    "vehicles_after": 361,
+    "days_before": 22,
+    "days_after": 25
+   },
+   {
+    "name": "Bengaluru–Mysuru Expressway, Ramanagara side",
+    "before": 69.55330683040091,
+    "after": 73.63892511879588,
+    "vehicles_before": 174,
+    "vehicles_after": 382,
+    "days_before": 30,
+    "days_after": 35
+   }
+  ],
+  "km": 60.3
+ }
+}

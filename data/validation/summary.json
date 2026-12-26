@@ -1,0 +1,585 @@
+{
+ "sensors": {
+  "roads": [
+   {
+    "name": "Box",
+    "orbit": 36,
+    "satellite": 97.22489,
+    "sensor": 92.50864,
+    "days": 10
+   },
+   {
+    "name": "Janakkala",
+    "orbit": 36,
+    "satellite": 92.21011,
+    "sensor": 92.06252,
+    "days": 9
+   },
+   {
+    "name": "Järvenpää",
+    "orbit": 36,
+    "satellite": 96.90729,
+    "sensor": 94.60828,
+    "days": 10
+   },
+   {
+    "name": "Levanto",
+    "orbit": 36,
+    "satellite": 94.95058,
+    "sensor": 89.3915,
+    "days": 9
+   },
+   {
+    "name": "Levanto",
+    "orbit": 79,
+    "satellite": 92.63244,
+    "sensor": 91.62594,
+    "days": 6
+   },
+   {
+    "name": "Riihimäki",
+    "orbit": 36,
+    "satellite": 91.69442,
+    "sensor": 92.94433,
+    "days": 11
+   },
+   {
+    "name": "Riihimäki",
+    "orbit": 79,
+    "satellite": 96.47556,
+    "sensor": 92.63547,
+    "days": 5
+   },
+   {
+    "name": "Tampere",
+    "orbit": 79,
+    "satellite": 65.53012,
+    "sensor": 66.77623,
+    "days": 10
+   }
+  ],
+  "trucks": {
+   "passed": 492,
+   "found": 260,
+   "luck": 49,
+   "bias": -0.22538,
+   "miss": 8.49081,
+   "stations": 7
+  },
+  "slow_roads": {
+   "passed": 219,
+   "found": 24,
+   "stations": 5
+  },
+  "all_checks": {
+   "count": 20,
+   "miss": 5.76336,
+   "worst": 26.90349
+  },
+  "quiet": {
+   "count": 12,
+   "miss": 7.93355
+  },
+  "busy": {
+   "count": 8,
+   "miss": 2.50807
+  },
+  "who": {
+   "trucks": {
+    "finds": 407,
+    "trucks": 0.74373,
+    "vans": 0.05111,
+    "cars": 0.02776,
+    "unknown": 0.1774
+   },
+   "faster": {
+    "finds": 150,
+    "trucks": 0.24867,
+    "vans": 0.13267,
+    "cars": 0.696,
+    "unknown": -0.07733
+   },
+   "satellite": 83.07977,
+   "sensor": 84.6063
+  }
+ },
+ "toll": {
+  "edges": [
+   -1700,
+   -1500,
+   -1300,
+   -1100,
+   -900,
+   -700,
+   -500,
+   -300,
+   -100,
+   100,
+   300,
+   500,
+   700,
+   900,
+   1100,
+   1300,
+   1500,
+   1700
+  ],
+  "rate": [
+   20.72,
+   16.47,
+   12.74,
+   18.43,
+   22.05,
+   27.07,
+   22.24,
+   6.7,
+   0.0,
+   1.11,
+   12.19,
+   15.69,
+   31.23,
+   21.18,
+   18.06,
+   23.9,
+   21.81
+  ],
+  "open": 23.2,
+  "gates": 12
+ },
+ "direction": {
+  "checks": 27,
+  "right": 26,
+  "expressway": [
+   {
+    "road": "Mumbai–Pune Expressway",
+    "km": 2.0,
+    "strip": 2,
+    "predicted": -1,
+    "seen": -1,
+    "forwards": 1,
+    "backwards": 540
+   },
+   {
+    "road": "Mumbai–Pune Expressway",
+    "km": 15.3,
+    "strip": 3,
+    "predicted": 1,
+    "seen": 1,
+    "forwards": 466,
+    "backwards": 1
+   }
+  ]
+ },
+ "old_photos": {
+  "road": "NH-44 Raikal, south of Hyderabad",
+  "first_version": {
+   "old": {
+    "photos": 28,
+    "right": 90,
+    "wrong": 15,
+    "per_photo": 2.7,
+    "average": 61.4
+   },
+   "new": {
+    "photos": 24,
+    "right": 4,
+    "wrong": 0,
+    "per_photo": 0.2,
+    "average": null
+   }
+  },
+  "corrected": {
+   "old": {
+    "photos": 28,
+    "right": 108,
+    "wrong": 13,
+    "per_photo": 3.4,
+    "average": 62.9
+   },
+   "new": {
+    "photos": 24,
+    "right": 133,
+    "wrong": 7,
+    "per_photo": 5.2,
+    "average": 63.0
+   }
+  },
+  "furthest_off_m": 11.0
+ },
+ "planted": {
+  "true": [
+   49.1,
+   54.6,
+   60.8,
+   67.9,
+   75.6
+  ],
+  "plain": [
+   53.0,
+   57.9,
+   63.3,
+   68.9,
+   75.7
+  ],
+  "corrected": [
+   49.5,
+   54.9,
+   61.4,
+   67.9,
+   75.3
+  ],
+  "planted": [
+   1547,
+   1840,
+   1938,
+   1967,
+   1935
+  ],
+  "found": [
+   707,
+   996,
+   1095,
+   1185,
+   1186
+  ],
+  "strength": [
+   13.3,
+   12.6,
+   12.0,
+   11.8,
+   11.5
+  ]
+ },
+ "brakes": [
+  {
+   "road": "mumbai-pune",
+   "slowed": 0.0,
+   "days": 60,
+   "tries": 60,
+   "slower": 0,
+   "same": 44,
+   "faster": 0,
+   "measured": -0.09947,
+   "spread": 1.41558
+  },
+  {
+   "road": "mumbai-pune",
+   "slowed": 3.0,
+   "days": 60,
+   "tries": 60,
+   "slower": 15,
+   "same": 17,
+   "faster": 0,
+   "measured": -3.00086,
+   "spread": 1.62282
+  },
+  {
+   "road": "mumbai-pune",
+   "slowed": 5.0,
+   "days": 60,
+   "tries": 60,
+   "slower": 41,
+   "same": 1,
+   "faster": 0,
+   "measured": -4.68646,
+   "spread": 1.63448
+  },
+  {
+   "road": "mumbai-pune",
+   "slowed": 8.0,
+   "days": 60,
+   "tries": 60,
+   "slower": 60,
+   "same": 0,
+   "faster": 0,
+   "measured": -7.54144,
+   "spread": 1.52096
+  },
+  {
+   "road": "bengaluru-mysuru",
+   "slowed": 0.0,
+   "days": 32,
+   "tries": 60,
+   "slower": 0,
+   "same": 2,
+   "faster": 0,
+   "measured": 0.07492,
+   "spread": 1.63664
+  },
+  {
+   "road": "bengaluru-mysuru",
+   "slowed": 3.0,
+   "days": 32,
+   "tries": 60,
+   "slower": 4,
+   "same": 5,
+   "faster": 0,
+   "measured": -2.73098,
+   "spread": 1.83588
+  },
+  {
+   "road": "bengaluru-mysuru",
+   "slowed": 5.0,
+   "days": 32,
+   "tries": 60,
+   "slower": 29,
+   "same": 1,
+   "faster": 0,
+   "measured": -5.07219,
+   "spread": 1.85851
+  },
+  {
+   "road": "bengaluru-mysuru",
+   "slowed": 8.0,
+   "days": 32,
+   "tries": 60,
+   "slower": 53,
+   "same": 0,
+   "faster": 0,
+   "measured": -7.77425,
+   "spread": 1.74679
+  },
+  {
+   "road": "nh44-shadnagar",
+   "slowed": 0.0,
+   "days": 52,
+   "tries": 60,
+   "slower": 0,
+   "same": 56,
+   "faster": 0,
+   "measured": 0.34038,
+   "spread": 0.91083
+  },
+  {
+   "road": "nh44-shadnagar",
+   "slowed": 3.0,
+   "days": 52,
+   "tries": 60,
+   "slower": 8,
+   "same": 25,
+   "faster": 0,
+   "measured": -2.38125,
+   "spread": 1.06695
+  },
+  {
+   "road": "nh44-shadnagar",
+   "slowed": 5.0,
+   "days": 52,
+   "tries": 60,
+   "slower": 33,
+   "same": 11,
+   "faster": 0,
+   "measured": -4.0155,
+   "spread": 1.29984
+  },
+  {
+   "road": "nh44-shadnagar",
+   "slowed": 8.0,
+   "days": 52,
+   "tries": 60,
+   "slower": 56,
+   "same": 1,
+   "faster": 0,
+   "measured": -6.48362,
+   "spread": 1.55549
+  },
+  {
+   "road": "nh52-solapur",
+   "slowed": 0.0,
+   "days": 55,
+   "tries": 60,
+   "slower": 1,
+   "same": 7,
+   "faster": 0,
+   "measured": -0.20147,
+   "spread": 1.46481
+  },
+  {
+   "road": "nh52-solapur",
+   "slowed": 3.0,
+   "days": 55,
+   "tries": 60,
+   "slower": 11,
+   "same": 2,
+   "faster": 0,
+   "measured": -3.31095,
+   "spread": 1.88577
+  },
+  {
+   "road": "nh52-solapur",
+   "slowed": 5.0,
+   "days": 55,
+   "tries": 60,
+   "slower": 22,
+   "same": 0,
+   "faster": 0,
+   "measured": -4.90739,
+   "spread": 2.02788
+  },
+  {
+   "road": "nh52-solapur",
+   "slowed": 8.0,
+   "days": 55,
+   "tries": 60,
+   "slower": 47,
+   "same": 0,
+   "faster": 0,
+   "measured": -7.61368,
+   "spread": 2.34587
+  },
+  {
+   "road": "nh44-karnal",
+   "slowed": 0.0,
+   "days": 52,
+   "tries": 60,
+   "slower": 0,
+   "same": 1,
+   "faster": 0,
+   "measured": -0.2516,
+   "spread": 2.09423
+  },
+  {
+   "road": "nh44-karnal",
+   "slowed": 3.0,
+   "days": 52,
+   "tries": 60,
+   "slower": 7,
+   "same": 0,
+   "faster": 0,
+   "measured": -3.4039,
+   "spread": 2.42337
+  },
+  {
+   "road": "nh44-karnal",
+   "slowed": 5.0,
+   "days": 52,
+   "tries": 60,
+   "slower": 16,
+   "same": 0,
+   "faster": 0,
+   "measured": -5.21481,
+   "spread": 2.63761
+  },
+  {
+   "road": "nh44-karnal",
+   "slowed": 8.0,
+   "days": 52,
+   "tries": 60,
+   "slower": 40,
+   "same": 0,
+   "faster": 0,
+   "measured": -8.12384,
+   "spread": 2.95725
+  },
+  {
+   "road": "yamuna",
+   "slowed": 0.0,
+   "days": 44,
+   "tries": 60,
+   "slower": 0,
+   "same": 0,
+   "faster": 0,
+   "measured": -0.37796,
+   "spread": 4.92172
+  },
+  {
+   "road": "yamuna",
+   "slowed": 3.0,
+   "days": 44,
+   "tries": 60,
+   "slower": 1,
+   "same": 0,
+   "faster": 0,
+   "measured": -4.4521,
+   "spread": 6.82163
+  },
+  {
+   "road": "yamuna",
+   "slowed": 5.0,
+   "days": 44,
+   "tries": 60,
+   "slower": 2,
+   "same": 0,
+   "faster": 0,
+   "measured": -6.53576,
+   "spread": 7.2904
+  },
+  {
+   "road": "yamuna",
+   "slowed": 8.0,
+   "days": 44,
+   "tries": 60,
+   "slower": 3,
+   "same": 0,
+   "faster": 0,
+   "measured": -8.4593,
+   "spread": 7.96088
+  }
+ ],
+ "satellites": [
+  {
+   "one": "S2A",
+   "other": "S2B",
+   "roads": 18,
+   "vehicles": 6976,
+   "difference": -0.14785,
+   "low": -1.73681,
+   "high": 1.42543
+  },
+  {
+   "one": "S2C",
+   "other": "S2B",
+   "roads": 21,
+   "vehicles": 4322,
+   "difference": -0.52969,
+   "low": -2.21857,
+   "high": 1.56378
+  }
+ ],
+ "radar": {
+  "finland": {
+   "trucks": 337,
+   "strength": 21.70603,
+   "offset_m": 10.0,
+   "cars": 2421
+  },
+  "photos": 875,
+  "roads": 17
+ },
+ "speed_gun": {
+  "scatter": 8.6,
+  "debra": {
+   "gun": 58.0,
+   "km": 5,
+   "vehicles": 104,
+   "average": 52.5,
+   "fast": 62.8,
+   "low": 58.1,
+   "high": 68.2,
+   "fast_as_read": 65.4,
+   "whole_stretch": {
+    "vehicles": 162,
+    "average": 52.6,
+    "fast": 63.1,
+    "low": 59.3,
+    "high": 67.2,
+    "fast_as_read": 65.5
+   }
+  },
+  "karnal": {
+   "loaded": 62.9,
+   "empty": 67.7,
+   "buses": 75.4,
+   "year": 2001,
+   "average": 64.4,
+   "low": 62.0,
+   "high": 66.9,
+   "vehicles": 339
+  },
+  "ratulia": {
+   "seen": 13,
+   "expected": 14.3,
+   "photos": 126
+  }
+ }
+}

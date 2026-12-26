@@ -1,0 +1,1436 @@
+[
+{
+"name": "Mumbai–Pune Expressway",
+"ref": "MPE",
+"lat": 18.7365,
+"lon": 73.54,
+"state": "Maharashtra",
+"id": "mumbai-pune"
+},
+{
+"name": "Yamuna Expressway",
+"ref": "Yamuna Expressway",
+"lat": 27.69,
+"lon": 77.735,
+"state": "Uttar Pradesh",
+"id": "yamuna"
+},
+{
+"name": "Bengaluru–Mysuru Expressway",
+"ref": "NH-275",
+"lat": 12.6249,
+"lon": 77.1006,
+"state": "Karnataka",
+"id": "bengaluru-mysuru"
+},
+{
+"name": "Sergarh, near Balasore",
+"ref": "NH-16",
+"lat": 21.4301,
+"lon": 86.8367,
+"state": "Odisha",
+"id": "nh16-balasore"
+},
+{
+"name": "Debra, near Kharagpur",
+"ref": "NH-16",
+"lat": 22.397,
+"lon": 87.523,
+"state": "West Bengal",
+"id": "nh16-debra"
+},
+{
+"name": "Choryasi, near Surat",
+"ref": "NH-48",
+"lat": 21.292,
+"lon": 72.9515,
+"state": "Gujarat",
+"id": "nh48-surat"
+},
+{
+"name": "Surajbari, Little Rann of Kutch",
+"ref": "NH-27",
+"lat": 23.256,
+"lon": 70.647,
+"state": "Gujarat",
+"id": "nh27-kutch"
+},
+{
+"name": "Panipat to Karnal",
+"ref": "NH-44",
+"lat": 29.56,
+"lon": 76.976,
+"state": "Haryana",
+"id": "nh44-karnal"
+},
+{
+"name": "Near Jalandhar",
+"ref": "NH-44",
+"lat": 31.624,
+"lon": 75.64,
+"state": "Punjab",
+"id": "nh44-jalandhar"
+},
+{
+"name": "Near Ongole",
+"ref": "NH-16",
+"lat": 15.887,
+"lon": 80.071,
+"state": "Andhra Pradesh",
+"id": "nh16-ongole"
+},
+{
+"name": "Vijayamangalam, near Erode",
+"ref": "NH-544",
+"lat": 11.2455,
+"lon": 77.5197,
+"state": "Tamil Nadu",
+"id": "nh544-erode"
+},
+{
+"name": "Near Nalbari",
+"ref": "NH-27",
+"lat": 26.476,
+"lon": 90.712,
+"state": "Assam",
+"id": "nh27-assam"
+},
+{
+"name": "Raikal, south of Hyderabad",
+"ref": "NH-44",
+"lat": 17.0065,
+"lon": 78.1945,
+"state": "Telangana",
+"id": "nh44-shadnagar"
+},
+{
+"name": "Etawah",
+"ref": "NH-19",
+"lat": 26.9956,
+"lon": 78.777,
+"state": "Uttar Pradesh",
+"id": "nh19-etawah"
+},
+{
+"name": "Kaushambi, near Prayagraj",
+"ref": "NH-19",
+"lat": 25.749,
+"lon": 81.171,
+"state": "Uttar Pradesh",
+"id": "nh19-kaushambi"
+},
+{
+"name": "Mohania",
+"ref": "NH-19",
+"lat": 25.188,
+"lon": 83.562,
+"state": "Bihar",
+"id": "nh19-mohania"
+},
+{
+"name": "Sonwa, near Tonk",
+"ref": "NH-52",
+"lat": 26.11,
+"lon": 75.745,
+"state": "Rajasthan",
+"id": "nh52-tonk"
+},
+{
+"name": "Near Shajapur",
+"ref": "NH-52",
+"lat": 23.331,
+"lon": 76.176,
+"state": "Madhya Pradesh",
+"id": "nh52-shajapur"
+},
+{
+"name": "Khalghat ghat road",
+"ref": "NH-52",
+"lat": 21.756,
+"lon": 75.157,
+"state": "Madhya Pradesh",
+"id": "nh52-khalghat"
+},
+{
+"name": "Shirpur",
+"ref": "NH-52",
+"lat": 21.32,
+"lon": 74.889,
+"state": "Maharashtra",
+"id": "nh52-shirpur"
+},
+{
+"name": "Tamalwadi, near Solapur",
+"ref": "NH-52",
+"lat": 17.852,
+"lon": 75.966,
+"state": "Maharashtra",
+"id": "nh52-solapur"
+},
+{
+"name": "Aganampudi toll plaza",
+"ref": "",
+"lat": 17.68549,
+"lon": 83.14993
+},
+{
+"name": "Ahmadpur toll plaza",
+"ref": "NH-27",
+"lat": 26.85828,
+"lon": 81.42244
+},
+{
+"name": "Akhepura toll plaza",
+"ref": "NH-52",
+"lat": 27.50815,
+"lon": 75.3444
+},
+{
+"name": "Alipiri toll plaza",
+"ref": "",
+"lat": 13.64754,
+"lon": 79.40553
+},
+{
+"name": "Allonia toll plaza",
+"ref": "NH-44",
+"lat": 22.26971,
+"lon": 79.54505
+},
+{
+"name": "Amakathadu toll plaza",
+"ref": "NH-44",
+"lat": 15.48645,
+"lon": 77.90106
+},
+{
+"name": "Amoli toll plaza",
+"ref": "NH-21",
+"lat": 27.10129,
+"lon": 77.09091
+},
+{
+"name": "Anantram toll plaza",
+"ref": "NH-19",
+"lat": 26.59501,
+"lon": 79.26827
+},
+{
+"name": "Aroli toll plaza",
+"ref": "NH-27",
+"lat": 25.09119,
+"lon": 75.19905
+},
+{
+"name": "Asanpur toll plaza",
+"ref": "NH-27",
+"lat": 26.29778,
+"lon": 86.63283
+},
+{
+"name": "Atal Setu toll plaza",
+"ref": "",
+"lat": 18.95177,
+"lon": 73.01865
+},
+{
+"name": "Attibele (BETL) toll plaza",
+"ref": "NH-44",
+"lat": 12.7767,
+"lon": 77.77696
+},
+{
+"name": "Azizpur toll plaza",
+"ref": "NH-7",
+"lat": 30.59303,
+"lon": 76.75933
+},
+{
+"name": "Babina toll plaza",
+"ref": "NH-44",
+"lat": 25.21691,
+"lon": 78.46458
+},
+{
+"name": "Badopatti toll plaza",
+"ref": "NH-52",
+"lat": 29.29915,
+"lon": 75.81995
+},
+{
+"name": "Bagepalli toll plaza",
+"ref": "NH-44",
+"lat": 13.79294,
+"lon": 77.76427
+},
+{
+"name": "Bajathur Barike toll plaza",
+"ref": "NH-75",
+"lat": 12.84908,
+"lon": 75.31662
+},
+{
+"name": "Ban toll plaza",
+"ref": "NH-44",
+"lat": 32.839,
+"lon": 74.9403
+},
+{
+"name": "Banskopa toll plaza",
+"ref": "NH-19",
+"lat": 23.49114,
+"lon": 87.37651
+},
+{
+"name": "Barajod (Bara) toll plaza",
+"ref": "NH-19",
+"lat": 26.38529,
+"lon": 80.01907
+},
+{
+"name": "Barkheda (Chandlai) toll plaza",
+"ref": "NH-52",
+"lat": 26.68826,
+"lon": 75.90478
+},
+{
+"name": "Bassi toll plaza",
+"ref": "NH-27",
+"lat": 25.03384,
+"lon": 74.81769
+},
+{
+"name": "Beliyad toll plaza",
+"ref": "NH-19",
+"lat": 23.76377,
+"lon": 86.79883
+},
+{
+"name": "Bengaluru Nelamangala Tollway - Navayuga toll plaza",
+"ref": "NH-48",
+"lat": 13.04967,
+"lon": 77.49435
+},
+{
+"name": "Bhalgam toll plaza",
+"ref": "NH-27",
+"lat": 23.92051,
+"lon": 71.78814
+},
+{
+"name": "Bharudi toll plaza",
+"ref": "NH-27",
+"lat": 21.80527,
+"lon": 70.66402
+},
+{
+"name": "Bhildi toll plaza",
+"ref": "NH-27",
+"lat": 24.14377,
+"lon": 71.97717
+},
+{
+"name": "Borkhedi (Nagpur ByPass) toll plaza",
+"ref": "NH-44",
+"lat": 20.85478,
+"lon": 78.96306
+},
+{
+"name": "Brahamarakotlu toll plaza",
+"ref": "NH-73",
+"lat": 12.8752,
+"lon": 75.00548
+},
+{
+"name": "Brijghat toll plaza",
+"ref": "NH-9",
+"lat": 28.76791,
+"lon": 78.10824
+},
+{
+"name": "Chaudhriwas toll plaza",
+"ref": "NH-52",
+"lat": 28.99809,
+"lon": 75.60454
+},
+{
+"name": "Chaukadi toll plaza",
+"ref": "NH-27",
+"lat": 26.78127,
+"lon": 82.41707
+},
+{
+"name": "Chenani Tunnel toll plaza",
+"ref": "NH-44",
+"lat": 33.04616,
+"lon": 75.27823
+},
+{
+"name": "Chiddan toll plaza",
+"ref": "NH-3",
+"lat": 31.61706,
+"lon": 74.69241
+},
+{
+"name": "Chitora toll plaza",
+"ref": "NH-44",
+"lat": 23.72539,
+"lon": 78.80922
+},
+{
+"name": "Choundha toll plaza",
+"ref": "NH-44",
+"lat": 26.46723,
+"lon": 78.01096
+},
+{
+"name": "Chuipali toll plaza",
+"ref": "NH-53",
+"lat": 21.29975,
+"lon": 82.9428
+},
+{
+"name": "Daffi toll plaza",
+"ref": "NH-19",
+"lat": 25.24834,
+"lon": 82.99397
+},
+{
+"name": "Dahar toll plaza",
+"ref": "NH-709",
+"lat": 29.31923,
+"lon": 76.91845
+},
+{
+"name": "Dankuni toll plaza",
+"ref": "NH-19",
+"lat": 22.69883,
+"lon": 88.28883
+},
+{
+"name": "Daroda toll plaza",
+"ref": "NH-44",
+"lat": 20.45059,
+"lon": 78.75535
+},
+{
+"name": "Dewas toll plaza",
+"ref": "SH28",
+"lat": 22.97519,
+"lon": 76.21877
+},
+{
+"name": "Dhadhar toll plaza",
+"ref": "NH-52",
+"lat": 28.33043,
+"lon": 75.05653
+},
+{
+"name": "Dhaneshwar toll plaza",
+"ref": "NH-27",
+"lat": 25.07257,
+"lon": 75.59838
+},
+{
+"name": "Dharamtar toll plaza",
+"ref": "NH-166A",
+"lat": 18.70335,
+"lon": 73.03565
+},
+{
+"name": "Dhilwan toll plaza",
+"ref": "NH-3",
+"lat": 31.49937,
+"lon": 75.32302
+},
+{
+"name": "Dhumiyani toll plaza",
+"ref": "NH-27",
+"lat": 21.7513,
+"lon": 70.32683
+},
+{
+"name": "Dighal toll plaza",
+"ref": "NH-352",
+"lat": 28.77744,
+"lon": 76.62131
+},
+{
+"name": "Dwarka Expressway  - Towards Yashobhumi, Delhi toll plaza",
+"ref": "NH-248BB",
+"lat": 28.53427,
+"lon": 77.035
+},
+{
+"name": "ECR , Poonjeri toll plaza",
+"ref": "SH49A",
+"lat": 12.61538,
+"lon": 80.16989
+},
+{
+"name": "ECR toll plaza",
+"ref": "SH49",
+"lat": 12.86164,
+"lon": 80.24189
+},
+{
+"name": "Expressway toll plaza",
+"ref": "NH-48",
+"lat": 28.39543,
+"lon": 76.98205
+},
+{
+"name": "Fatehpur toll plaza",
+"ref": "NH-27",
+"lat": 25.12185,
+"lon": 76.57303
+},
+{
+"name": "GNC toll plaza",
+"ref": "",
+"lat": 13.67289,
+"lon": 79.3512
+},
+{
+"name": "Gamjal toll plaza",
+"ref": "NH-44",
+"lat": 19.02655,
+"lon": 78.36258
+},
+{
+"name": "Gharaunda (Karnal) toll plaza",
+"ref": "NH-44",
+"lat": 29.58105,
+"lon": 76.97842
+},
+{
+"name": "Gogunda (Jaswantgarh) toll plaza",
+"ref": "NH-27",
+"lat": 24.7661,
+"lon": 73.52394
+},
+{
+"name": "Guabari toll plaza",
+"ref": "NH-27",
+"lat": 26.47631,
+"lon": 89.75649
+},
+{
+"name": "Gurau (Semra Atikabad) toll plaza",
+"ref": "NH-19",
+"lat": 26.99647,
+"lon": 78.77731
+},
+{
+"name": "Gwalior Bypass (Mehra) toll plaza",
+"ref": "NH-44",
+"lat": 26.19748,
+"lon": 78.2408
+},
+{
+"name": "Handia/Sujala toll plaza",
+"ref": "NH-19",
+"lat": 25.3787,
+"lon": 82.15683
+},
+{
+"name": "Hariabara toll plaza",
+"ref": "NH-27",
+"lat": 26.1526,
+"lon": 87.44519
+},
+{
+"name": "Husludanga toll plaza",
+"ref": "NH-27",
+"lat": 26.56025,
+"lon": 88.91934
+},
+{
+"name": "IVRCL - Chengapalli Tollways Limited toll plaza",
+"ref": "NH-544",
+"lat": 11.09509,
+"lon": 77.15143
+},
+{
+"name": "Indalwai toll plaza",
+"ref": "NH-44",
+"lat": 18.53825,
+"lon": 78.23988
+},
+{
+"name": "Indore Dewas (Indore Bypass) toll plaza",
+"ref": "NH-52",
+"lat": 22.8247,
+"lon": 75.93833
+},
+{
+"name": "Indore Dewas (Indore side) toll plaza",
+"ref": "NH-52",
+"lat": 22.95951,
+"lon": 76.08429
+},
+{
+"name": "Jaitpur toll plaza",
+"ref": "NH-44",
+"lat": 22.54999,
+"lon": 79.60074
+},
+{
+"name": "Jajau (Old Baretha) toll plaza",
+"ref": "NH-44",
+"lat": 26.93248,
+"lon": 77.93348
+},
+{
+"name": "Jewar toll plaza",
+"ref": "",
+"lat": 28.1147,
+"lon": 77.57472
+},
+{
+"name": "Kachkoot toll plaza",
+"ref": "NH-44",
+"lat": 33.87446,
+"lon": 75.04336
+},
+{
+"name": "Kallakurichi toll plaza",
+"ref": "NH-79",
+"lat": 11.73659,
+"lon": 79.00953
+},
+{
+"name": "Kaniminke toll plaza",
+"ref": "NH-275",
+"lat": 12.84047,
+"lon": 77.41837
+},
+{
+"name": "Kasaba User toll plaza",
+"ref": "NH-50",
+"lat": 16.78687,
+"lon": 75.73989
+},
+{
+"name": "Kasepalli toll plaza",
+"ref": "NH-44",
+"lat": 15.06173,
+"lon": 77.63027
+},
+{
+"name": "Kashi toll plaza",
+"ref": "NE3",
+"lat": 28.89645,
+"lon": 77.64498
+},
+{
+"name": "Keerampur toll plaza",
+"ref": "NH-44",
+"lat": 11.19378,
+"lon": 78.10314
+},
+{
+"name": "Khadaka toll plaza",
+"ref": "NH-353I",
+"lat": 21.03858,
+"lon": 78.97953
+},
+{
+"name": "Khadkhadi Main Entry toll plaza",
+"ref": "NEX",
+"lat": 28.84235,
+"lon": 77.77763
+},
+{
+"name": "Khalapur toll plaza",
+"ref": "MPE",
+"lat": 18.80097,
+"lon": 73.28522
+},
+{
+"name": "Khalghat (Indore - Khalghat) toll plaza",
+"ref": "NH-52",
+"lat": 22.17374,
+"lon": 75.45691
+},
+{
+"name": "Khalghat -MP/Maharashtra Border(Sendhwa, Jamli) toll plaza",
+"ref": "NH-52",
+"lat": 21.75635,
+"lon": 75.15658
+},
+{
+"name": "Khaniwade toll plaza",
+"ref": "NH-48",
+"lat": 19.51901,
+"lon": 72.91703
+},
+{
+"name": "Kharghar toll plaza",
+"ref": "SPH",
+"lat": 19.03736,
+"lon": 73.07837
+},
+{
+"name": "Kharpada toll plaza",
+"ref": "NH-66",
+"lat": 18.84499,
+"lon": 73.09445
+},
+{
+"name": "Khemana toll plaza",
+"ref": "NH-27",
+"lat": 24.24138,
+"lon": 72.46268
+},
+{
+"name": "Khokhraj/Sirohi toll plaza",
+"ref": "NH-19",
+"lat": 25.57623,
+"lon": 81.52955
+},
+{
+"name": "Kini toll plaza",
+"ref": "NH-48",
+"lat": 16.87667,
+"lon": 74.29823
+},
+{
+"name": "Kiratpur toll plaza",
+"ref": "NH-503",
+"lat": 31.20419,
+"lon": 76.55257
+},
+{
+"name": "Kishangarh toll plaza",
+"ref": "NH-48",
+"lat": 26.59531,
+"lon": 74.93921
+},
+{
+"name": "Korai toll plaza",
+"ref": "NH-21",
+"lat": 27.11487,
+"lon": 77.71593
+},
+{
+"name": "Korlapadu Plaza toll plaza",
+"ref": "NH-65",
+"lat": 17.15957,
+"lon": 79.47492
+},
+{
+"name": "Krishnagiri toll plaza",
+"ref": "NH-44",
+"lat": 12.54465,
+"lon": 78.20133
+},
+{
+"name": "Kumbalam toll plaza",
+"ref": "NH-66",
+"lat": 9.89529,
+"lon": 76.31362
+},
+{
+"name": "Ladpalwan toll plaza",
+"ref": "NH-54",
+"lat": 32.19789,
+"lon": 75.5336
+},
+{
+"name": "Lakhanpur/ Rajbagh toll plaza",
+"ref": "NH-44",
+"lat": 32.38176,
+"lon": 75.59935
+},
+{
+"name": "Lalanagar toll plaza",
+"ref": "NH-19",
+"lat": 25.26822,
+"lon": 82.48585
+},
+{
+"name": "Landhari toll plaza",
+"ref": "NH-9",
+"lat": 29.29239,
+"lon": 75.6483
+},
+{
+"name": "Lasedi toll plaza",
+"ref": "NH-52",
+"lat": 28.71201,
+"lon": 75.48159
+},
+{
+"name": "Laxmannath toll plaza",
+"ref": "NH-16",
+"lat": 21.83858,
+"lon": 87.24669
+},
+{
+"name": "Ludhewai toll plaza",
+"ref": "NH-21",
+"lat": 27.17844,
+"lon": 77.41684
+},
+{
+"name": "Luharali toll plaza",
+"ref": "NH-34",
+"lat": 28.49908,
+"lon": 77.62707
+},
+{
+"name": "Madina Korsan toll plaza",
+"ref": "NH-9",
+"lat": 28.92672,
+"lon": 76.44226
+},
+{
+"name": "Madurai toll plaza",
+"ref": "MRR",
+"lat": 9.88122,
+"lon": 78.13848
+},
+{
+"name": "Maithi toll plaza",
+"ref": "NH-27",
+"lat": 26.11274,
+"lon": 85.56503
+},
+{
+"name": "Makhel toll plaza",
+"ref": "NH-27",
+"lat": 23.49046,
+"lon": 70.94262
+},
+{
+"name": "Makrauli Kalan toll plaza",
+"ref": "NH-709",
+"lat": 28.9442,
+"lon": 76.60995
+},
+{
+"name": "Malera toll plaza",
+"ref": "NH-27",
+"lat": 24.71235,
+"lon": 73.09369
+},
+{
+"name": "Malthone toll plaza",
+"ref": "NH-44",
+"lat": 24.32213,
+"lon": 78.52611
+},
+{
+"name": "Mandawnagar toll plaza",
+"ref": "NH-27",
+"lat": 26.81065,
+"lon": 82.73147
+},
+{
+"name": "Manoharabad toll plaza",
+"ref": "NH-44",
+"lat": 17.80116,
+"lon": 78.47174
+},
+{
+"name": "Mansar (Kamptee - Kanhan Bypass)/ Tekadi toll plaza",
+"ref": "NH-44",
+"lat": 21.38236,
+"lon": 79.25333
+},
+{
+"name": "Marur toll plaza",
+"ref": "NH-44",
+"lat": 14.50202,
+"lon": 77.63146
+},
+{
+"name": "Mevad toll plaza",
+"ref": "SH 41",
+"lat": 23.52739,
+"lon": 72.38818
+},
+{
+"name": "Mohania toll plaza",
+"ref": "NH-19",
+"lat": 25.18834,
+"lon": 83.56164
+},
+{
+"name": "Mulund-Airoli toll plaza",
+"ref": "",
+"lat": 19.15352,
+"lon": 72.96581
+},
+{
+"name": "Mundiyar toll plaza",
+"ref": "NH-27",
+"lat": 25.20866,
+"lon": 77.13593
+},
+{
+"name": "Mundka - Bakkarwala  - Towards IGI Airport (UER-2) toll plaza",
+"ref": "NH-344M",
+"lat": 28.67278,
+"lon": 77.01113
+},
+{
+"name": "NHAI Karjeevanhalli toll plaza",
+"ref": "NH-48",
+"lat": 13.61222,
+"lon": 76.95446
+},
+{
+"name": "Nalavadi toll plaza",
+"ref": "NH-67",
+"lat": 15.36983,
+"lon": 75.35749
+},
+{
+"name": "Nandani toll plaza",
+"ref": "NH-52",
+"lat": 17.4732,
+"lon": 75.85518
+},
+{
+"name": "Narayanpura toll plaza",
+"ref": "NH-27",
+"lat": 24.61368,
+"lon": 74.23176
+},
+{
+"name": "Navayuga Devanhalli toll plaza",
+"ref": "NH-648",
+"lat": 13.20725,
+"lon": 77.76226
+},
+{
+"name": "Navayuga Devanhally/Sadahalli toll plaza",
+"ref": "NH-44",
+"lat": 13.1934,
+"lon": 77.64992
+},
+{
+"name": "Nemili toll plaza",
+"ref": "NH-48",
+"lat": 12.98181,
+"lon": 79.96921
+},
+{
+"name": "Nijjarpura toll plaza",
+"ref": "NH-3",
+"lat": 31.57754,
+"lon": 74.99721
+},
+{
+"name": "Nivedita Setu toll plaza",
+"ref": "NH-12",
+"lat": 22.65411,
+"lon": 88.32505
+},
+{
+"name": "ORR  Entry toll plaza",
+"ref": "ORR",
+"lat": 17.40747,
+"lon": 78.35413
+},
+{
+"name": "Palempalli toll plaza",
+"ref": "NH-40",
+"lat": 14.51347,
+"lon": 78.79122
+},
+{
+"name": "Paliyekkara , National Highway 47 toll plaza",
+"ref": "NH-544",
+"lat": 10.44294,
+"lon": 76.26022
+},
+{
+"name": "Palsit toll plaza",
+"ref": "NH-19",
+"lat": 23.1787,
+"lon": 88.02631
+},
+{
+"name": "Panikauri toll plaza",
+"ref": "NH-27",
+"lat": 26.57392,
+"lon": 88.52262
+},
+{
+"name": "Panipat Bypass toll plaza",
+"ref": "NH-44",
+"lat": 29.43334,
+"lon": 76.97042
+},
+{
+"name": "Panthangi toll plaza",
+"ref": "NH-65",
+"lat": 17.23268,
+"lon": 78.96045
+},
+{
+"name": "Parsoni Khem toll plaza",
+"ref": "NH-27",
+"lat": 26.45174,
+"lon": 85.02272
+},
+{
+"name": "Paschim Madati toll plaza",
+"ref": "NH-27",
+"lat": 26.56896,
+"lon": 88.27537
+},
+{
+"name": "Patas toll plaza",
+"ref": "NH-65",
+"lat": 18.42462,
+"lon": 74.46626
+},
+{
+"name": "Pawangaon toll plaza",
+"ref": "NH-353I",
+"lat": 21.18157,
+"lon": 79.18126
+},
+{
+"name": "Pimpalgaon toll plaza",
+"ref": "NH-60",
+"lat": 20.14192,
+"lon": 73.97633
+},
+{
+"name": "Pippalwada toll plaza",
+"ref": "NH-44",
+"lat": 19.78095,
+"lon": 78.56561
+},
+{
+"name": "Pithadiya toll plaza",
+"ref": "NH-27",
+"lat": 22.0826,
+"lon": 70.78093
+},
+{
+"name": "Pullur toll plaza",
+"ref": "NH-44",
+"lat": 15.88773,
+"lon": 78.01713
+},
+{
+"name": "Rahanka toll plaza",
+"ref": "",
+"lat": 27.20222,
+"lon": 78.11476
+},
+{
+"name": "Raikal toll plaza",
+"ref": "NH-44",
+"lat": 17.00653,
+"lon": 78.1945
+},
+{
+"name": "Rajadhok toll plaza",
+"ref": "NH-21",
+"lat": 26.85892,
+"lon": 76.1041
+},
+{
+"name": "Raksha toll plaza",
+"ref": "NH-27",
+"lat": 25.46166,
+"lon": 78.45113
+},
+{
+"name": "Ramayana toll plaza",
+"ref": "NH-9",
+"lat": 29.10076,
+"lon": 75.88494
+},
+{
+"name": "Ramnagar toll plaza",
+"ref": "NH-27",
+"lat": 25.27891,
+"lon": 77.61439
+},
+{
+"name": "Rangalibazna toll plaza",
+"ref": "NH-317",
+"lat": 26.68478,
+"lon": 89.23079
+},
+{
+"name": "Rasoiya Dhamna toll plaza",
+"ref": "NH-19",
+"lat": 24.32341,
+"lon": 85.38798
+},
+{
+"name": "Rithola toll plaza",
+"ref": "NH-48",
+"lat": 24.85013,
+"lon": 74.58212
+},
+{
+"name": "Rohad toll plaza",
+"ref": "NH-44",
+"lat": 28.47478,
+"lon": 77.3055
+},
+{
+"name": "Rohini toll plaza",
+"ref": "",
+"lat": 26.84012,
+"lon": 88.29993
+},
+{
+"name": "Rolmamda toll plaza",
+"ref": "NH-44",
+"lat": 19.27992,
+"lon": 78.4093
+},
+{
+"name": "Ronahi toll plaza",
+"ref": "NH-27",
+"lat": 26.768,
+"lon": 81.9496
+},
+{
+"name": "Saini Majra toll plaza",
+"ref": "NH-152",
+"lat": 30.19693,
+"lon": 76.70582
+},
+{
+"name": "Sale Tax Barrier toll plaza",
+"ref": "NH-5",
+"lat": 30.73338,
+"lon": 76.69603
+},
+{
+"name": "Salemgarh toll plaza",
+"ref": "NH-27",
+"lat": 26.63179,
+"lon": 84.23832
+},
+{
+"name": "Sambhu (Ghaggar) toll plaza",
+"ref": "NH-44",
+"lat": 30.40383,
+"lon": 76.73605
+},
+{
+"name": "Samruddhi Mahamarg exit toll plaza",
+"ref": "",
+"lat": 19.32684,
+"lon": 73.20139
+},
+{
+"name": "Sarore toll plaza",
+"ref": "NH-44",
+"lat": 32.61206,
+"lon": 74.9376
+},
+{
+"name": "Sasaram toll plaza",
+"ref": "NH-19",
+"lat": 24.95712,
+"lon": 83.95495
+},
+{
+"name": "Sasthan toll plaza",
+"ref": "NH-66",
+"lat": 13.47638,
+"lon": 74.71295
+},
+{
+"name": "Sawkala toll plaza",
+"ref": "NH-19",
+"lat": 24.59967,
+"lon": 84.70282
+},
+{
+"name": "Semri toll plaza",
+"ref": "NH-27",
+"lat": 25.88002,
+"lon": 79.21036
+},
+{
+"name": "Sergarh toll plaza",
+"ref": "NH-16",
+"lat": 21.43007,
+"lon": 86.83671
+},
+{
+"name": "Shakhapur toll plaza",
+"ref": "NH-44",
+"lat": 16.53553,
+"lon": 77.94481
+},
+{
+"name": "Shibpur toll plaza",
+"ref": "NH-12",
+"lat": 24.15073,
+"lon": 88.18639
+},
+{
+"name": "Shirpur toll plaza",
+"ref": "NH-52",
+"lat": 21.31965,
+"lon": 74.88932
+},
+{
+"name": "Shivapur toll plaza",
+"ref": "NH-48",
+"lat": 18.33141,
+"lon": 73.8524
+},
+{
+"name": "Simliya toll plaza",
+"ref": "NH-27",
+"lat": 25.16998,
+"lon": 76.1306
+},
+{
+"name": "Siwaya toll plaza",
+"ref": "NH-334",
+"lat": 29.09562,
+"lon": 77.71105
+},
+{
+"name": "Sohna Gurgaon toll plaza",
+"ref": "NH-248A",
+"lat": 28.33355,
+"lon": 77.06767
+},
+{
+"name": "Somanahalli toll plaza",
+"ref": "NH-948",
+"lat": 12.78342,
+"lon": 77.50091
+},
+{
+"name": "Somatne toll plaza",
+"ref": "NH-48",
+"lat": 18.70007,
+"lon": 73.69212
+},
+{
+"name": "Somna toll plaza",
+"ref": "NH-34",
+"lat": 28.06271,
+"lon": 77.94593
+},
+{
+"name": "Sonampetty toll plaza",
+"ref": "NH-16",
+"lat": 14.69378,
+"lon": 79.97886
+},
+{
+"name": "Songir toll plaza",
+"ref": "NH-52",
+"lat": 21.05102,
+"lon": 74.78492
+},
+{
+"name": "Sonwa (Sonva) toll plaza",
+"ref": "NH-52",
+"lat": 26.10991,
+"lon": 75.74481
+},
+{
+"name": "Srinagar - Kanyakumari Highway toll plaza",
+"ref": "NH-44",
+"lat": 28.00688,
+"lon": 77.33292
+},
+{
+"name": "Sullurpeta toll plaza",
+"ref": "NH-16",
+"lat": 13.74483,
+"lon": 79.99084
+},
+{
+"name": "Surajbari toll plaza",
+"ref": "NH-27",
+"lat": 23.23363,
+"lon": 70.68949
+},
+{
+"name": "Talegaon toll plaza",
+"ref": "MPE",
+"lat": 18.714,
+"lon": 73.62461
+},
+{
+"name": "Tamalwadi toll plaza",
+"ref": "NH-52",
+"lat": 17.85203,
+"lon": 75.96568
+},
+{
+"name": "Tendua (Gorakhpur Bypass) toll plaza",
+"ref": "NH-27",
+"lat": 26.72414,
+"lon": 83.27449
+},
+{
+"name": "Tidagundi toll plaza",
+"ref": "NH-52",
+"lat": 17.00839,
+"lon": 75.75879
+},
+{
+"name": "Titarpani toll plaza",
+"ref": "NH-44",
+"lat": 23.23386,
+"lon": 79.04717
+},
+{
+"name": "Toll plaza toll plaza",
+"ref": "NH-48",
+"lat": 19.25699,
+"lon": 72.87129
+},
+{
+"name": "Toll plaza toll plaza",
+"ref": "SH64",
+"lat": 23.06131,
+"lon": 75.9205
+},
+{
+"name": "Toll plaza toll plaza",
+"ref": "NH-9",
+"lat": 28.93748,
+"lon": 76.39992
+},
+{
+"name": "Toll plaza toll plaza",
+"ref": "NH-44",
+"lat": 30.98897,
+"lon": 75.7906
+},
+{
+"name": "Toll plaza toll plaza",
+"ref": "NH-44",
+"lat": 31.62503,
+"lon": 75.64026
+},
+{
+"name": "Toll_booth Trichy -Dindigul Highway toll plaza",
+"ref": "NH-83",
+"lat": 10.53648,
+"lon": 78.25696
+},
+{
+"name": "Triyakhetal toll plaza",
+"ref": "NH-530",
+"lat": 28.48031,
+"lon": 79.2839
+},
+{
+"name": "Tundla toll plaza",
+"ref": "NH-19",
+"lat": 27.21848,
+"lon": 78.27241
+},
+{
+"name": "Ulundurpet toll plaza",
+"ref": "NH-38",
+"lat": 11.70605,
+"lon": 79.32238
+},
+{
+"name": "Undavariya/ Sirohi toll plaza",
+"ref": "NH-27",
+"lat": 24.63363,
+"lon": 72.90703
+},
+{
+"name": "Usaka ( Chamari) toll plaza",
+"ref": "NH-27",
+"lat": 26.0367,
+"lon": 79.57796
+},
+{
+"name": "Vaghasia toll plaza",
+"ref": "NH-47",
+"lat": 22.42311,
+"lon": 71.08884
+},
+{
+"name": "Vaikundam toll plaza",
+"ref": "NH-544",
+"lat": 11.51346,
+"lon": 77.9238
+},
+{
+"name": "Valsang toll plaza",
+"ref": "NH-150",
+"lat": 17.58959,
+"lon": 76.07444
+},
+{
+"name": "Vanageri toll plaza",
+"ref": "NH-50",
+"lat": 15.81932,
+"lon": 76.17483
+},
+{
+"name": "Vanana toll plaza",
+"ref": "NH-27",
+"lat": 21.66481,
+"lon": 69.7096
+},
+{
+"name": "Varadharajapuram toll plaza",
+"ref": "SH234",
+"lat": 12.93022,
+"lon": 80.07988
+},
+{
+"name": "Varahi toll plaza",
+"ref": "NH-27",
+"lat": 23.79116,
+"lon": 71.42763
+},
+{
+"name": "Vashi toll plaza",
+"ref": "SPH",
+"lat": 19.06415,
+"lon": 72.98047
+},
+{
+"name": "Vighaket toll plaza",
+"ref": "NH-44",
+"lat": 24.7889,
+"lon": 78.44815
+},
+{
+"name": "Vijayamangalam toll plaza",
+"ref": "NH-544",
+"lat": 11.24551,
+"lon": 77.51971
+},
+{
+"name": "Vikravandi toll plaza",
+"ref": "NH-132",
+"lat": 12.02431,
+"lon": 79.53813
+},
+{
+"name": "Waifal toll plaza",
+"ref": "ME-2",
+"lat": 20.97805,
+"lon": 78.93214
+},
+{
+"name": "Walajapet toll plaza",
+"ref": "NH-48",
+"lat": 12.91084,
+"lon": 79.40108
+}
+]

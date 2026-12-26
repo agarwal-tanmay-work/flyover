@@ -1,0 +1,16 @@
+*.pyc
+.gstack/
+.pytest_cache/
+.venv/
+__pycache__/
+data/roads/_*.json
+docs/deck/slides/
+docs/video/work/
+live/
+pool.json
+web/.cache/
+web/node_modules/
+docs/video/sound/
+fill.log
+.vercel/
+.env*

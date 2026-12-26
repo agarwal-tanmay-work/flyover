@@ -1,0 +1,15 @@
+{
+ "voice": "en-IN-NeerjaExpressiveNeural",
+ "rate": "+9%",
+ "scenes": [
+  {"id": "hook", "text": "This truck is doing seventy two. We know, because a satellite saw it. From seven hundred and eighty six kilometres up."},
+  {"id": "problem", "text": "Speeding is behind seven in ten road deaths in India. One lakh thirty thousand people, in a single year. So the Mumbai Pune Expressway got speed cameras, for more than a hundred crore rupees. Did the trucks slow down? Nobody could say. We found no published speeds from before."},
+  {"id": "how", "text": "The satellite could. It takes its blue, green and red photo one after the other. A parked truck looks normal. A moving truck leaves three dots. And the gap between them is its speed."},
+  {"id": "verdict", "text": "The old photos still exist. So we went back in time. Every dot is a real truck. Blue, before the cameras. Orange, after. Four thousand six hundred trucks, measured six ways. And no. They did not slow down."},
+  {"id": "live", "text": "Now try any highway. Type a name, press the button, and this website reads the satellite photos, live. Fifteen seconds later, you see how fast the trucks drive."},
+  {"id": "next", "text": "It measures every kilometre. And between the houses, trucks drive as fast as on open road. That is where the next fix belongs. One click makes the page for the district meeting."},
+  {"id": "trust", "text": "Can you trust it? We slowed the traffic in real photos by five. It measured five point one. Road sensors in Finland said eighty five. The satellite said eighty three."},
+  {"id": "impact", "text": "Five kilometres an hour less means thirty percent less risk of a deadly crash. What comes next? One hour with a speed gun. Then ninety days on one corridor, for about one lakh rupees."},
+  {"id": "end", "text": "India has thousands of flyovers. This one is seven hundred and eighty six kilometres up."}
+ ]
+}

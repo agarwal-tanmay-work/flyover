@@ -1,0 +1,36 @@
+{
+ "scatter": 8.6,
+ "debra": {
+  "gun": 58.0,
+  "km": 5,
+  "vehicles": 104,
+  "average": 52.5,
+  "fast": 62.8,
+  "low": 58.1,
+  "high": 68.2,
+  "fast_as_read": 65.4,
+  "whole_stretch": {
+   "vehicles": 162,
+   "average": 52.6,
+   "fast": 63.1,
+   "low": 59.3,
+   "high": 67.2,
+   "fast_as_read": 65.5
+  }
+ },
+ "karnal": {
+  "loaded": 62.9,
+  "empty": 67.7,
+  "buses": 75.4,
+  "year": 2001,
+  "average": 64.4,
+  "low": 62.0,
+  "high": 66.9,
+  "vehicles": 339
+ },
+ "ratulia": {
+  "seen": 13,
+  "expected": 14.3,
+  "photos": 126
+ }
+}

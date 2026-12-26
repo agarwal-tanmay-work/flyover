@@ -1,0 +1,20 @@
+{
+ "note": "The satellite's sensor strips see the colours in opposite order. From the strip number in the photo's metadata we predicted, before looking at any traffic, which way vehicles seem to move. NH = highway, strip = sensor strip at the toll gate, plus and minus = vehicles seen moving each way.",
+ "checks": 13,
+ "right": 12,
+ "rows": [
+  {"road": "NH-52 Solapur", "strip": [3], "predicted": "+", "plus": 168, "minus": 18},
+  {"road": "NH-52 Shirpur", "strip": [6], "predicted": "-", "plus": 42, "minus": 138},
+  {"road": "NH-52 Khalghat", "strip": [6], "predicted": "-", "plus": 31, "minus": 130},
+  {"road": "SH-28 Dewas", "strip": [9], "predicted": "+", "plus": 20, "minus": 20},
+  {"road": "NH-44 Lakhnadon", "strip": [10, 11], "predicted": "-", "plus": 53, "minus": 77},
+  {"road": "NH-52 Shajapur", "strip": [9], "predicted": "+", "plus": 95, "minus": 4},
+  {"road": "NH-19 Mohania", "strip": [6], "predicted": "-", "plus": 9, "minus": 94},
+  {"road": "NH-27 Mundiyar, orbit 62", "strip": [1], "predicted": "+", "plus": 33, "minus": 21},
+  {"road": "NH-27 Mundiyar, orbit 105", "strip": [11], "predicted": "+", "plus": 22, "minus": 11},
+  {"road": "NH-27 Jhansi", "strip": [7], "predicted": "+", "plus": 62, "minus": 16},
+  {"road": "NH-19 Kaushambi", "strip": [6], "predicted": "-", "plus": 12, "minus": 104},
+  {"road": "NH-52 Tonk", "strip": [4], "predicted": "-", "plus": 26, "minus": 108},
+  {"road": "NH-19 Etawah", "strip": [5], "predicted": "+", "plus": 107, "minus": 61}
+ ]
+}

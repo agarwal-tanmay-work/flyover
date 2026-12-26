@@ -1,0 +1,28 @@
+/* The look shared by the deck, the idea document and the film. The website has the same values in web/src/styles.css. */
+@font-face { font-family: Figtree; src: url(figtree.woff2) format("woff2"); font-weight: 300 900; }
+@font-face { font-family: Figtree; src: url(figtree-ext.woff2) format("woff2"); font-weight: 300 900; unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20C0; }
+@font-face { font-family: "Look Serif"; src: url(serif.woff2) format("woff2"); font-style: italic; }
+:root {
+  --night: #050607; --line: rgb(255 255 255 / 0.1); --line-2: rgb(255 255 255 / 0.2); --ink: #f4f5f7; --ink-2: #b1b6bf; --ink-3: #8a909a;
+  --button: #1769ff; --before: #6eaaff; --after: #ff8d55; --good: #46d991;
+}
+* { box-sizing: border-box; margin: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; background: var(--night); }
+body { font-family: Figtree, sans-serif; color: var(--ink); background: var(--night); font-kerning: normal; -webkit-font-smoothing: antialiased; }
+h1, h2 { font-weight: 330; letter-spacing: -0.034em; line-height: 1.05; }
+h3 { font-weight: 560; letter-spacing: -0.012em; line-height: 1.22; }
+h1 i, h2 i, .it { font-family: "Look Serif"; font-style: italic; font-weight: 400; letter-spacing: -0.012em; font-size: 1.07em; line-height: 0.9; }
+b, strong { font-weight: 580; }
+ul, ol { padding: 0; list-style: none; }
+.soft { color: var(--ink-2); }
+.num { font-variant-numeric: tabular-nums; }
+.tag { display: inline-block; padding: 7px 15px; border: 1px solid var(--line-2); border-radius: 10px; font-size: 16px; line-height: 1.2; color: #d8dbe0; background: #101216; }
+.card { border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(180deg, #12161a, #0a0c0e 75%); }
+.mark { display: inline-flex; align-items: center; font-weight: 640; letter-spacing: 0.012em; line-height: 1; }
+.mark svg { width: 1.05em; height: 0.9em; margin: 0 0.05em; overflow: visible; }
+.mark circle { fill: none; stroke-width: 3; mix-blend-mode: screen; }
+/* Orange on the left, blue on the right: the two photos of the satellite, one second apart. */
+.glow { position: absolute; pointer-events: none; }
+.glow::before, .glow::after { content: ""; position: absolute; top: 0; width: 58%; height: 100%; border-radius: 50%; }
+.glow::before { left: 8%; background: radial-gradient(closest-side, rgb(255 118 54 / 0.82), rgb(255 112 50 / 0.6) 18%, rgb(255 106 46 / 0.35) 36%, rgb(255 100 42 / 0.15) 55%, rgb(255 96 40 / 0.045) 74%, rgb(255 96 40 / 0)); }
+.glow::after { right: 8%; background: radial-gradient(closest-side, rgb(66 150 255 / 0.86), rgb(56 140 255 / 0.63) 18%, rgb(48 130 255 / 0.37) 36%, rgb(42 122 255 / 0.16) 55%, rgb(40 118 255 / 0.05) 74%, rgb(40 118 255 / 0)); }

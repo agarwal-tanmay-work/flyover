@@ -1,0 +1,200 @@
+[
+ {
+  "road": "Mumbai–Pune Expressway",
+  "km": 2.0,
+  "strip": 2,
+  "predicted": -1,
+  "seen": -1,
+  "forwards": 1,
+  "backwards": 540
+ },
+ {
+  "road": "Mumbai–Pune Expressway",
+  "km": 15.3,
+  "strip": 3,
+  "predicted": 1,
+  "seen": 1,
+  "forwards": 466,
+  "backwards": 1
+ },
+ {
+  "road": "Yamuna Expressway",
+  "km": 9.3,
+  "strip": 1,
+  "predicted": 1,
+  "seen": 1,
+  "forwards": 351,
+  "backwards": 9
+ },
+ {
+  "road": "Bengaluru–Mysuru Expressway",
+  "km": 8.0,
+  "strip": 2,
+  "predicted": -1,
+  "seen": -1,
+  "forwards": 68,
+  "backwards": 1100
+ },
+ {
+  "road": "NH-16 Sergarh, near Balasore",
+  "km": 4.5,
+  "strip": 3,
+  "predicted": 1,
+  "seen": 1,
+  "forwards": 66,
+  "backwards": 7
+ },
+ {
+  "road": "NH-16 Debra, near Kharagpur",
+  "km": 4.5,
+  "strip": 5,
+  "predicted": 1,
+  "seen": 1,
+  "forwards": 44,
+  "backwards": 5
+ },
+ {
+  "road": "NH-48 Choryasi, near Surat",
+  "km": 4.6,
+  "strip": 8,
+  "predicted": -1,
+  "seen": -1,
+  "forwards": 2,
+  "backwards": 117
+ },
+ {
+  "road": "NH-27 Surajbari, Little Rann of Kutch",
+  "km": 4.6,
+  "strip": 7,
+  "predicted": 1,
+  "seen": 1,
+  "forwards": 160,
+  "backwards": 18
+ },
+ {
+  "road": "NH-44 Panipat to Karnal",
+  "km": 5.0,
+  "strip": 6,
+  "predicted": -1,
+  "seen": -1,
+  "forwards": 17,
+  "backwards": 366
+ },
+ {
+  "road": "NH-44 Near Jalandhar",
+  "km": 4.5,
+  "strip": 8,
+  "predicted": -1,
+  "seen": -1,
+  "forwards": 4,
+  "backwards": 55
+ },
+ {
+  "road": "NH-16 Near Ongole",
+  "km": 4.6,
+  "strip": 1,
+  "predicted": 1,
+  "seen": 1,
+  "forwards": 233,
+  "backwards": 16
+ },
+ {
+  "road": "NH-544 Vijayamangalam, near Erode",
+  "km": 4.5,
+  "strip": 5,
+  "predicted": 1,
+  "seen": 1,
+  "forwards": 63,
+  "backwards": 5
+ },
+ {
+  "road": "NH-27 Near Nalbari",
+  "km": 4.4,
+  "strip": 3,
+  "predicted": 1,
+  "seen": 1,
+  "forwards": 74,
+  "backwards": 23
+ },
+ {
+  "road": "NH-44 Raikal, south of Hyderabad",
+  "km": 4.5,
+  "strip": 3,
+  "predicted": 1,
+  "seen": 1,
+  "forwards": 889,
+  "backwards": 59
+ },
+ {
+  "road": "NH-19 Etawah",
+  "km": 7.2,
+  "strip": 5,
+  "predicted": 1,
+  "seen": 1,
+  "forwards": 79,
+  "backwards": 9
+ },
+ {
+  "road": "NH-19 Kaushambi, near Prayagraj",
+  "km": 4.5,
+  "strip": 6,
+  "predicted": -1,
+  "seen": -1,
+  "forwards": 4,
+  "backwards": 138
+ },
+ {
+  "road": "NH-19 Mohania",
+  "km": 4.6,
+  "strip": 6,
+  "predicted": -1,
+  "seen": -1,
+  "forwards": 5,
+  "backwards": 138
+ },
+ {
+  "road": "NH-52 Sonwa, near Tonk",
+  "km": 4.5,
+  "strip": 4,
+  "predicted": -1,
+  "seen": -1,
+  "forwards": 21,
+  "backwards": 157
+ },
+ {
+  "road": "NH-52 Near Shajapur",
+  "km": 4.4,
+  "strip": 9,
+  "predicted": 1,
+  "seen": 1,
+  "forwards": 190,
+  "backwards": 4
+ },
+ {
+  "road": "NH-52 Khalghat ghat road",
+  "km": 4.5,
+  "strip": 6,
+  "predicted": -1,
+  "seen": -1,
+  "forwards": 39,
+  "backwards": 174
+ },
+ {
+  "road": "NH-52 Shirpur",
+  "km": 4.5,
+  "strip": 6,
+  "predicted": -1,
+  "seen": -1,
+  "forwards": 51,
+  "backwards": 198
+ },
+ {
+  "road": "NH-52 Tamalwadi, near Solapur",
+  "km": 4.4,
+  "strip": 3,
+  "predicted": 1,
+  "seen": 1,
+  "forwards": 695,
+  "backwards": 57
+ }
+]

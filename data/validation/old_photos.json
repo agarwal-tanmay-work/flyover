@@ -1,0 +1,36 @@
+{
+ "road": "NH-44 Raikal, south of Hyderabad",
+ "first_version": {
+  "old": {
+   "photos": 28,
+   "right": 90,
+   "wrong": 15,
+   "per_photo": 2.7,
+   "average": 61.4
+  },
+  "new": {
+   "photos": 24,
+   "right": 4,
+   "wrong": 0,
+   "per_photo": 0.2,
+   "average": null
+  }
+ },
+ "corrected": {
+  "old": {
+   "photos": 28,
+   "right": 108,
+   "wrong": 13,
+   "per_photo": 3.4,
+   "average": 62.9
+  },
+  "new": {
+   "photos": 24,
+   "right": 133,
+   "wrong": 7,
+   "per_photo": 5.2,
+   "average": 63.0
+  }
+ },
+ "furthest_off_m": 11.0
+}

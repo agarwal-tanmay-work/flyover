@@ -1,0 +1,8 @@
+# only to build the deck, the idea document and the film again
+playwright
+python-pptx
+edge-tts
+soundfile
+# only to draw the map of India again
+shapely
+segno>=1.6
